@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PreserveAR – Taj Mahal AR Scan</title>
+  <style>
+    :root {
+      --accent: #c084fc;
+      --bg: #fdfcfb;
+      --text: #333;
+      --dark: #1a1a1a;
+    }
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    header {
+      background: linear-gradient(to right, #c084fc, #9333ea);
+      color: white;
+      text-align: center;
+      padding: 80px 20px;
+    }
+    header h1 {
+      font-size: 3em;
+      margin: 0;
+      animation: fadeIn 1s ease-in-out;
+    }
+    header p {
+      font-size: 1.2em;
+      margin-top: 10px;
+      animation: fadeIn 1.5s ease-in-out;
+    }
+    section {
+      padding: 60px 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+    h2 {
+      color: var(--accent);
+      font-size: 2em;
+      margin-bottom: 10px;
+    }
+    img {
+      width: 100%;
+      max-width: 800px;
+      display: block;
+      margin: 20px auto;
+      border-radius: 12px;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+      transition: transform 0.3s ease;
+    }
+    img:hover {
+      transform: scale(1.02);
+    }
+    .qr {
+      text-align: center;
+      margin-top: 40px;
+      background: #f3f3f3;
+      padding: 30px;
+      border-radius: 12px;
+      box-shadow: 0 0 15px rgba(192, 132, 252, 0.3);
+    }
+    .qr img {
+      width: 180px;
+      margin-top: 10px;
+    }
+    footer {
+      background: var(--dark);
+      color: #ccc;
+      text-align: center;
+      padding: 30px;
+      font-size: 0.9em;
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>PreserveAR</h1>
+    <p>Bringing Monuments to Life Through Augmented Reality</p>
+  </header>
+
+  <section>
+    <h2>Mission</h2>
+    <p>Cultural heritage is fragile. <strong>PreserveAR</strong> uses Augmented Reality to digitally safeguard iconic monuments, making history immersive, accessible, and unforgettable.</p>
+  </section>
+
+  <section>
+    <h2>Featured Scan: Taj Mahal</h2>
+    <p>This high-resolution image captures the intricate details of the Taj Mahal. It’s part of our effort to digitally preserve cultural heritage through AR.</p>
+    <img src="taj mahal.jpg" alt="Taj Mahal Scan" />
+    <p style="text-align:center;"><em>Coming soon: Explore this monument in Augmented Reality.</em></p>
+  </section>
+
+  <section class="qr">
+    <h2>Try It Yourself</h2>
+    <p>Scan the QR code to visit this website or future AR experience.</p>
+    <img src="scan.jpg" alt="QR Code to AR Experience" />
+  </section>
+
+  <div style="text-align:center; margin-top:20px;">
+  <a href="http://127.0.0.1:5500/index.html" target="_blank" style="
+    display: inline-block;
+    padding: 12px 24px;
+    background-color: #9333ea;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: bold;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+  ">Launch PreserveAR</a>
+</div>
+
+  <section>
+  <h2>About the Team</h2>
+  <p><strong>PreserveAR</strong> was created by a dynamic team of six innovators passionate about cultural heritage, immersive technology, and impactful storytelling. This project was developed during a hackathon, blending AR, design, and strategy to bring monuments to life.</p>
+
+  <ul style="list-style: none; padding-left: 0; margin-top: 20px;">
+    <li><strong>Prisha Kaushal</strong> – AR Developer & Visual Storyteller</li>
+    <li><strong>Ansh Dixit</strong> – UX Designer & Interaction Lead</li>
+    <li><strong>Harshita Aggarwal</strong> – Content Strategist & Researcher</li>
+    <li><strong>Yatendra Tripathi</strong> – Technical Developer & Backend Support</li>
+    <li><strong>Jaya Gupta</strong> – Branding & Presentation Specialist</li>
+    <li><strong>Deepanshu Sehrawat</strong> – Project Manager & Outreach Coordinator</li>
+  </ul>
+
+  <p style="margin-top: 20px;">Together, we believe in the power of technology to preserve the past and inspire the future. Our mission is to make heritage accessible, immersive, and unforgettable.</p>
+</section>
+
+  <footer>
+    © 2025 PreserveAR | Built with purpose and passion
+  </footer>
+
+</body>
+</html>
